@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="eCompany CRM">
+  <rect width="64" height="64" rx="14" fill="#07111f"/>
+  <path d="M18 39.5V24.2h28v6.4H25.3v2.6h17.2v5.9H25.3v3h21.4v6.5H18z" fill="#fff"/>
+  <path d="M18 16h28v6.1H18z" fill="#3b82f6"/>
+</svg>
